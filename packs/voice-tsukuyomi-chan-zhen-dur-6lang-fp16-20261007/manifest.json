@@ -1,0 +1,63 @@
+{
+ "chunkBytes": 25165824,
+ "chunks": [
+  {
+   "bytes": 25165824,
+   "name": "chunk-000",
+   "sha256": "269d70de8efb9ef41cdfd5de0a4acd220eb263163c8d1586c2b627c8cb1eaec6"
+  },
+  {
+   "bytes": 14503410,
+   "name": "chunk-001",
+   "sha256": "56131bbd5133d34a5d7cf4bd668c83a2da1fe8157fbbb849a94c4d1b9569b4ff"
+  }
+ ],
+ "createdAt": "2026-10-07",
+ "createdBy": "tools/pack.py (Claude Fable 5.1)",
+ "engine": "piper-plus",
+ "engineConfig": {
+  "kind": "piper-plus-voice",
+  "sampleRate": 22050,
+  "speakers": 1
+ },
+ "files": [
+  {
+   "bytes": 39662905,
+   "offset": 0,
+   "path": "model.onnx",
+   "sha256": "d10f3806abeda0ec9ee294d0e39ef5f3884c47b4b09028d23375b71db4107712"
+  },
+  {
+   "bytes": 6329,
+   "offset": 39662905,
+   "path": "config.json",
+   "sha256": "f6a373726beef08f9094e97f434185b1f9840b76ced0a73281fc40023b02d02d"
+  }
+ ],
+ "lang": [
+  "ja",
+  "en",
+  "zh",
+  "es",
+  "fr",
+  "pt"
+ ],
+ "license": {
+  "attribution": "つくよみちゃんコーパス（CV.夢前黎）https://tyc.rei-yumesaki.net/material/corpus/ ；model: derivative of ayousanz/piper-plus-tsukuyomi-chan; zh/en language vectors from ayousanz/piper-plus-base (CC-BY-4.0)",
+  "file": "LICENSE.txt",
+  "name": "つくよみちゃんコーパス利用規約（衍生模型；model card: license other / tsukuyomi-chan-corpus）+ base model CC-BY-4.0",
+  "sha256": "ff76774a797dfedbd00d6b0b167cebf5ceb341d380d865ed4cba495310ace4d9"
+ },
+ "name": "月读（中英增强，时长可接管）— つくよみちゃん piper-plus 六语单音色，fp16，中英改读底模的语言向量 + dur_override 输入（唱歌用）",
+ "notes": "Modified model (see LICENSE.txt §[4]). Needs the runtime pack (onnxruntime-web) and one text-frontend pack per language. With dur_override all zeros it reads exactly like voice-tsukuyomi-chan-zhen-6lang-fp16-20261002. The credit block and the four prohibited uses must be shown in the product UI.",
+ "sha256": "466803b3eba2be734c26955c1b701a7e64e566a3e997474c4c744666768e56f9",
+ "slug": "voice-tsukuyomi-chan-zhen-dur-6lang-fp16-20261007",
+ "source": {
+  "converted": "dur_override input on top of voice-tsukuyomi-chan-zhen-6lang-fp16-20261002 (see LICENSE.txt §[4]); all zeros = that pack, sample-identical",
+  "file": "voice-tsukuyomi-chan-zhen-6lang-fp16-20261002/model.onnx @ sha256 ae7ab68a… + piper-plus/dur-override-exp/make_dur_override.py; config.json = that pack's",
+  "model": "https://huggingface.co/ayousanz/piper-plus-tsukuyomi-chan"
+ },
+ "task": "tts",
+ "totalBytes": 39669234,
+ "v": 1
+}

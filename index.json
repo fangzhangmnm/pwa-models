@@ -135,6 +135,24 @@
    "totalBytes": 30975688,
    "chunks": 2,
    "license": "Apache-2.0"
+  },
+  {
+   "slug": "voice-tsukuyomi-chan-zhen-dur-6lang-fp16-20261007",
+   "id": "56d81c8eb51e693e937397e2557ac3af4dff328e420b761c6e5df8b8b5b80ca6",
+   "name": "月读（中英增强，时长可接管）— つくよみちゃん piper-plus 六语单音色，fp16，中英改读底模的语言向量 + dur_override 输入（唱歌用）",
+   "task": "tts",
+   "lang": [
+    "ja",
+    "en",
+    "zh",
+    "es",
+    "fr",
+    "pt"
+   ],
+   "engine": "piper-plus",
+   "totalBytes": 39669234,
+   "chunks": 2,
+   "license": "つくよみちゃんコーパス利用規約（衍生模型；model card: license other / tsukuyomi-chan-corpus）+ base model CC-BY-4.0"
   }
  ],
  "layout": "packs/<slug>/{manifest.json, chunk-NNN, LICENSE.txt}; id = sha256(manifest.json bytes)",
