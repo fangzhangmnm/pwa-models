@@ -186,9 +186,9 @@
    "name": "月读（中英增强）",
    "engine": "piper-plus",
    "file": "voices/tsukuyomi-chan-zhen.json",
-   "sha256": "373d3812840a49cc09aa964f57279d72808a2a54f54c8db261763c4cb04d60e3",
+   "sha256": "99c20b7edd8e07c0351ad28fee3b0bafbce705a8fb426fc1d9f89305fc4e0741",
    "packs": [
-    "voice-tsukuyomi-chan-zhen-6lang-fp16-20261002",
+    "voice-tsukuyomi-chan-zhen-dur-6lang-fp16-20261007",
     "runtime-onnxruntime-web-1.30.0-20261001"
    ],
    "langPacks": {
