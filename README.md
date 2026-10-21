@@ -39,7 +39,7 @@ voices/<id>.json                 # 音色定义：一个音色由哪几个包组
 
 | 音色 | 由哪些包组成 | 下载 |
 |---|---|---|
-| `tsukuyomi-chan-zhen` 月读（中英增强）（日 / 英 / 中；つくよみちゃん 的衍生模型，带预设输入：0x0–0xF 每一位让一个模块（时长 / 文本编码器 / 流 / 解码器）改读 piper-plus-base 的语言向量，时长那位开时提速 1.5 倍；config 的 `preset_default` = 中文 3、英文 9，日文默认 0 = 原版逐采样相同） | `voice-tsukuyomi-chan-zhen-dur-6lang-fp16-20261007` + `runtime-onnxruntime-web-1.30.0-20261001`；日语 `lang-ja-pyopenjtalk-plus-0.4.1.post9-20261001`、英语 `lang-en-cmudict-20261001`、中文 `lang-zh-pinyin-20261001`（后四个和原版共用） | 权重 37.8 MB + 共用包 |
+| `tsukuyomi-chan-zhen` 小月相（中英增强）（2026-10-21 起的中文名，此前叫「月读（中英增强）」，id / 包名不动；日 / 英 / 中；つくよみちゃん 的衍生模型，带预设输入：0x0–0xF 每一位让一个模块（时长 / 文本编码器 / 流 / 解码器）改读 piper-plus-base 的语言向量，时长那位开时提速 1.5 倍；config 的 `preset_default` = 中文 3、英文 9，日文默认 0 = 原版逐采样相同） | `voice-tsukuyomi-chan-zhen-dur-6lang-fp16-20261007` + `runtime-onnxruntime-web-1.30.0-20261001`；日语 `lang-ja-pyopenjtalk-plus-0.4.1.post9-20261001`、英语 `lang-en-cmudict-20261001`、中文 `lang-zh-pinyin-20261001`（后四个和原版共用） | 权重 37.8 MB + 共用包 |
 | ~~`tsukuyomi-chan`~~ つくよみちゃん（**2026-10-02 sunset**，由 `tsukuyomi-chan-zhen` 取代；音色定义挪到 `voices/sunset/`，包按「只增」留着）（日 / 英 / 中；日语是训练语言，英 / 中是带日语口音的迁移） | `voice-tsukuyomi-chan-6lang-fp16-20260613` + `runtime-onnxruntime-web-1.30.0-20261001`；日语 `lang-ja-pyopenjtalk-plus-0.4.1.post9-20261001`；英语 `lang-en-cmudict-20261001`；中文 `lang-zh-pinyin-20261001` | 66.2 MB（37.8 + 3.5 + 23.3 + 0.8 + 0.7） |
 
 | slug | 内容 | 许可 | 出处 |

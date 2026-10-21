@@ -1,7 +1,7 @@
 {
  "v": 1,
  "id": "tsukuyomi-chan-zhen",
- "name": "月读（中英增强）",
+ "name": "小月相（中英增强）",
  "engine": "piper-plus",
  "packs": [
   "voice-tsukuyomi-chan-zhen-dur-6lang-fp16-20261007",
@@ -39,7 +39,7 @@
   "ayousanz/piper-plus-base — CC-BY-4.0 (zh / en language vectors)",
   "Open JTalk · MeCab · NAIST-jdic · pyopenjtalk-plus · CMUdict · g2p-en · pypinyin · ONNX Runtime"
  ],
- "notes": "Derivative of tsukuyomi-chan with a preset input (0..15, one bit per module: dp / enc_p / flow / dec read piper-plus-base's vector; dp on = 1.5x faster). Defaults (config preset_default): zh 3, en 9, ja 0 = the source model. es / fr / pt are in the model but have no text frontend here. 2026-10-21: weights pack switched to the dur_override build (voice-…-dur-…-20261007; all-zero override == the 20261002 pack sample-for-sample, so JustReadBooks and MoonSinger embed the same file). The 20261002 pack stays published (packs are never removed).",
+ "notes": "2026-10-21: display name 月读 → 小月相 (family-wide Chinese name for つくよみちゃん, user 2026-10-12; id / pack names unchanged). Derivative of tsukuyomi-chan with a preset input (0..15, one bit per module: dp / enc_p / flow / dec read piper-plus-base's vector; dp on = 1.5x faster). Defaults (config preset_default): zh 3, en 9, ja 0 = the source model. es / fr / pt are in the model but have no text frontend here. 2026-10-21: weights pack switched to the dur_override build (voice-…-dur-…-20261007; all-zero override == the 20261002 pack sample-for-sample, so JustReadBooks and MoonSinger embed the same file). The 20261002 pack stays published (packs are never removed).",
  "createdAt": "2026-10-02",
  "createdBy": "backend/build-zhen-pack.mjs (Claude Opus 5.5)"
 }

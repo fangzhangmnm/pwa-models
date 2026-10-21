@@ -183,10 +183,10 @@
   },
   {
    "id": "tsukuyomi-chan-zhen",
-   "name": "月读（中英增强）",
+   "name": "小月相（中英增强）",
    "engine": "piper-plus",
    "file": "voices/tsukuyomi-chan-zhen.json",
-   "sha256": "99c20b7edd8e07c0351ad28fee3b0bafbce705a8fb426fc1d9f89305fc4e0741",
+   "sha256": "ce3fdb0943b648c16e6d5731028a871186409fc2a8f018bedd91521fbb3a1fde",
    "packs": [
     "voice-tsukuyomi-chan-zhen-dur-6lang-fp16-20261007",
     "runtime-onnxruntime-web-1.30.0-20261001"
