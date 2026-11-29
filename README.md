@@ -65,4 +65,5 @@ voices/<id>.json                 # 音色定义：一个音色由哪几个包组
 ## 镜像
 
 - 主源：本仓 GitHub Pages `https://fangzhangmnm.github.io/pwa-models/`
+- 腾讯云 EdgeOne Pages 海外版 `https://models.weebpaint.com/`（项目 pwa-models-site，`.github/workflows/edgeone.yml` 每次推 main 原样上传；`edgeone.json` 发跨站放行头）。家族 app 默认先试这里、再试 GitHub（user 2026-11-28：国内连 GitHub 常常卡住不报错）。added by Claude Opus 5.5 2026-11-28
 - 镜像：Hugging Face（待建）；用户也可整包下载后在 app 内自传，或经 OneDrive 在自己设备间搬运。

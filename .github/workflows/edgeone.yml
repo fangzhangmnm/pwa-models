@@ -1,0 +1,32 @@
+# 把本仓（GitHub Pages 直出的同一份静态文件）原样再传一份到腾讯云 EdgeOne Pages 海外加速区，项目 pwa-models-site。
+# created 2026-11-28 by Claude Opus 5.5（user 拍板：模型 / 音源各开一个腾讯的家族子域名；app 下载顺序 = 腾讯 → GitHub）。
+# 做法与坑同家族根 ai-docs/20261128-edgeone-pages-hosting.md。GitHub Pages 照旧从 main 根目录直出，不受这里影响。
+# edgeone.json 让每个文件带 Access-Control-Allow-Origin: *（app 在别的域名上跨站读，GitHub Pages 本来就这么发）。
+# 仓库密钥 EDGEONE_API_TOKEN 没填 = 跳过。
+name: Deploy EdgeOne
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: edgeone
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - name: Deploy to EdgeOne Pages
+        env:
+          EDGEONE_API_TOKEN: ${{ secrets.EDGEONE_API_TOKEN }}
+        run: |
+          if [ -z "$EDGEONE_API_TOKEN" ]; then echo "No EDGEONE_API_TOKEN, skipping EdgeOne"; exit 0; fi
+          mkdir site
+          rsync -a --exclude .git --exclude .github repo/ site/
+          ls -la site; du -sh site
+          npx -y edgeone@1.7.5 makers deploy site -n pwa-models-site -a overseas -e production -t "$EDGEONE_API_TOKEN"
